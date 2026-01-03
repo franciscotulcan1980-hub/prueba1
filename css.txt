@@ -1,0 +1,103 @@
+    :root {
+      --nav-link-color: rgba(233, 242, 251, 1);
+      --nav-link-hover-color: rgb(190, 217, 243);
+      --title-span-color: rgb(4, 44, 13);
+      --hero-background: rgb(255, 255, 255);
+      --hero-background-gradient: linear-gradient(0deg, rgba(255,255,255,1) 0%, rgba(17,57,96,1) 100%);
+      --font-small: 0.5em;
+      --font-medium: 1em;
+      --font-medium-large: 1.25em;
+      --font-large: 1.5rem;
+      --font-x-large: 2rem;
+      --font-2x-large: 3rem;
+      --font-3x-large: 3.5rem;
+      --font-4x-large: 4rem;
+      --font-5x-large: 4.5rem;
+      --font-6x-large: 5rem;
+      --font-7x-large: 5.5rem;
+      --text-color: rgba(7, 26, 44, 1);
+      --transition-slow: 0.6s;
+      --transition-medium: 0.4s;
+      --transition-fast: 0.2s;
+      --transition-fastest: 0.1s;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: "Quicksand", 'Times New Roman', Times, serif;
+      text-align: justify;
+      font-size:large;
+      color: var(--text-color);
+    }
+
+    h2, h3 { color: var(--title-span-color); font-weight: bold; }
+    .container { width: 60%; margin: 0 auto; }
+
+    .navigation {
+      width: 100%; position: fixed; top: 0; height: 62px; z-index: 100;
+      background: rgb(14, 83, 50);
+    }
+
+    .nav-container {
+      width: 90%; height: 100%; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-around;
+    }
+
+    .nav-container .links {
+      display: flex; gap: 25px; font-family: "Courier New", monospace;
+    }
+
+    .nav-container a {
+      text-decoration: none; color: var(--nav-link-color);
+      transition: var(--transition-fast);
+    }
+
+    .nav-container a:hover { color: var(--nav-link-hover-color); }
+
+    .hero {
+      height: 800px;
+      background-image: url("https://concepto.de/wp-content/uploads/2014/08/moral-e1551400677634.jpg");
+      background-size: cover; background-position: center;
+      box-shadow: inset 0 0 300px 2000px rgba(138, 166, 218, 0.8);
+    }
+
+    .hero .text {
+      height: 100%; display: flex; flex-direction: column;
+      justify-content: center; align-items: center; text-align: center; gap: 15px;
+    }
+
+    .hero .title span {
+      color: var(--title-span-color);
+      border-bottom: 5px solid var(--title-span-color);
+    }
+
+    #footer span { color: var(--nav-link-hover-color); }
+
+    @media (max-width: 768px) {
+      .container { width: 90%; }
+      .hero { height: 400px; }
+      .nav-container .links { display: none; }
+      .menu-btn { display: block; }
+    }
+
+    section { scroll-margin-top: 70px; }
+
+    .menu-btn {
+      display: none; background: none; border: none;
+      font-size: 28px; color: white; cursor: pointer;
+    }
+
+    .mobile-sidenav {
+      display: none; flex-direction: column;
+      position: fixed; top: 50px; width: 100%; z-index: 99;
+      background: rgba(17,57,96,1);
+    }
+
+    .mobile-sidenav a {
+      padding: 15px; text-decoration: none; color: white;
+      border-top: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .mobile-links-active { display: flex; }
